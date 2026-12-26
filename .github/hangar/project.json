@@ -1,0 +1,26 @@
+{
+  "name": "RexTrade",
+  "repo": "rexsystems/RexTrade",
+  "description": "Player to player item and currency trades",
+  "category": "economy",
+  "keywords": [
+    "trade",
+    "trading",
+    "economy",
+    "items"
+  ],
+  "tags": [
+    "SUPPORTS_FOLIA"
+  ],
+  "files": [
+    {
+      "glob": "target/*.jar",
+      "platforms": [
+        "PAPER"
+      ]
+    }
+  ],
+  "min_versions": {
+    "PAPER": "1.21"
+  }
+}
